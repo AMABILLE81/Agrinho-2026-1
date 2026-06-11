@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVida - Sustentabilidade no Dia a Dia</title>
+    <style>
+        /* Estilos Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            background-color: #1b5e20;
+            display: flex;
+            justify-content: center;
+            padding: 0.8rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Seções */
+        section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        section h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Grid dos 3R's */
+        .grid-3rs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background-color: #e8f5e9;
+            padding: 1.5rem;
+            border-left: 5px solid #4caf50;
+            border-radius: 4px;
+        }
+
+        .card h3 {
+            color: #1b5e20;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Dicas Rápidas */
+        ul {
+            list-style-type: square;
+            margin-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EcoVida</h1>
+        <p>Pequenas ações, grandes impactos para o nosso planeta.</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#pilares">Os 3 R's</a>
+        <a href="#dicas">Dicas Práticas</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="sobre">
+            <h2>O que é Sustentabilidade?</h2>
+            <p>Sustentabilidade é a capacidade de suprir as necessidades do presente sem comprometer a habilidade das próximas gerações de suprirem as suas próprias necessidades. Envolve um equilíbrio entre <strong>desenvolvimento econômico, cuidado ambiental e justiça social</strong>.</p>
+        </section>
+
+        <section id="pilares">
+            <h2>A Importância dos 3 R's</h2>
+            <p>Para reduzir o nosso impacto no meio ambiente, podemos seguir três passos práticos fundamentais:</p>
+            
+            <div class="grid-3rs">
+                <div class="card">
+                    <h3>1. Reduzir</h3>
+                    <p>Diminuir o consumo de bens e serviços, evitando o desperdício. Compre apenas o necessário e prefira produtos com menos embalagens.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Reutilizar</h3>
+                    <p>Dar uma nova utilidade a objetos que seriam descartados. Garrafas, potes de vidro e caixas podem virar organizadores ou itens de decoração.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Reciclar</h3>
+                    <p>Transformar materiais usados em novos produtos através da coleta seletiva. Papel, plástico, vidro e metal podem ganhar vida nova.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="dicas">
+            <h2>Como Ajudar no Dia a Dia?</h2>
+            <p>Mudar hábitos simples pode fazer uma diferença enorme a longo prazo. Veja por onde começar:</p>
+            <br>
+            <ul>
+                <li><strong>Economize água:</strong> Feche a torneira enquanto escova os dentes e reduza o tempo no banho.</li>
+                <li><strong>Evite plásticos de uso único:</strong> Substitua sacolas plásticas por ecobags e use garrafas retornáveis.</li>
+                <li><strong>Apague as luzes:</strong> Não deixe lâmpadas ou aparelhos eletrônicos ligados em cômodos vazios.</li>
+                <li><strong>Prefira o comércio local:</strong> Além de apoiar a economia da sua região, diminui a pegada de carbono do transporte de mercadorias.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 EcoVida. Projeto Web com Foco em Sustentabilidade.</p>
+    </footer>
+
+</body>
+</html>
